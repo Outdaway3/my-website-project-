@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cantor College - All Courses</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <section class="sub-header-computing">
+        <nav>
+            <img src="../images/logo.png" alt="Cantor College Logo">
+
+         
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="nav-links">
+                <ul>
+                    <li><a href="home.html">HOME</a></li>
+                    <li><a href="about us.html">ABOUT US</a></li>
+                    <li><a href="How to find us.html">HOW TO FIND US</a></li>
+                    <li><a href="courses.html">ALL COURSES</a></li>
+                    <li><a href="computing courses.html">COMPUTING COURSES</a></li>
+                    <li><a href="contact us.html">CONTACT US</a></li>
+                    <li><a href="design courses.html">DESIGN COURSES</a></li>
+                    <li><a href="facilities.html">FACILITIES</a></li>
+                    <li><a href="information for staff.html">STAFF INFO</a></li>
+                    <li><a href="information for students.html">STUDENT INFO</a></li>
+                    <li><a href="learning resources.html">LEARNING RESOURCES</a></li>
+                    <li><a href="working with business.html">BUSINESS</a></li>
+                </ul>
+            </div>
+        </nav>
+        <h1>All Courses</h1>
+    </section>
+
+   
+    <section class="computing-intro">
+        <h2>Browse Our Complete Course Catalogue</h2>
+        <p>
+            Explore our full range of Computing and Design courses. Use the filters below to 
+            find undergraduate, postgraduate, or foundation year courses that match your interests.
+        </p>
+    </section>
+
+  
+    <section class="courses">
+        <div class="About-Us" style="max-width: 95%; margin: 30px auto;">
+            <h2 style="margin-bottom: 20px; text-align: center;">Filter Courses</h2>
+            <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                <div>
+                    <label for="subjectFilter" style="font-weight: 600; margin-right: 10px;">Subject:</label>
+                    <select id="subjectFilter" style="padding: 10px 20px; border: 2px solid #ddd; border-radius: 5px; font-size: 16px; cursor: pointer;">
+                        <option value="all">All Subjects</option>
+                        <option value="Computing">Computing</option>
+                        <option value="Art and design">Art and Design</option>
+                    </select>
+                </div>
+                
+                <div>
+                    <label for="typeFilter" style="font-weight: 600; margin-right: 10px;">Level:</label>
+                    <select id="typeFilter" style="padding: 10px 20px; border: 2px solid #ddd; border-radius: 5px; font-size: 16px; cursor: pointer;">
+                        <option value="all">All Levels</option>
+                        <option value="Undergraduate">Undergraduate</option>
+                        <option value="Postgraduate">Postgraduate</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="foundationFilter" style="font-weight: 600; margin-right: 10px;">Type:</label>
+                    <select id="foundationFilter" style="padding: 10px 20px; border: 2px solid #ddd; border-radius: 5px; font-size: 16px; cursor: pointer;">
+                        <option value="all">All Types</option>
+                        <option value="standard">Standard Courses</option>
+                        <option value="foundation">Foundation Year</option>
+                    </select>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 20px;">
+                <p id="courseCount" style="font-size: 18px; color: peru; font-weight: 600;"></p>
+            </div>
+        </div>
+
+        
+        <div id="loading" style="text-align: center; padding: 50px; font-size: 20px; color: peru;">
+            Loading courses...
+        </div>
+
+  
+        <div id="coursesContainer"></div>
+    </section>
+
+    
+    <section class="computing-cta">
+        <h2>Ready to Start Your Journey?</h2>
+        <p>Explore our courses and take the first step towards an exciting future at Cantor College.</p>
+        <a href="contact us.html" class="explore-btn">Contact Us for More Information</a>
+        <a href="about us.html" class="explore-btn">Learn More About Cantor College</a>
+    </section>
+
+   
+    <footer>
+        <p>&copy; 2025 Cantor College. All rights reserved.</p>
+        <p>Tel: (01321) 2340 235 | Fax: (01321) 2340 236</p>
+        <p>Email: info@cantorcollege.ac.uk</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <script src="../js/json.js"></script>
+
+</body>
+</html>
